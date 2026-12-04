@@ -1,0 +1,194 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f4f6f9;
+  color: #333;
+}
+
+.menu {
+  background-color: #1e293b;
+  padding: 16px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.menu-logo {
+  color: #38bdf8;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.menu-links {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+.menu-links a {
+  color: #f8fafc;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.menu-links a:hover {
+  color: #38bdf8;
+}
+
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+h1 {
+  margin-bottom: 24px;
+  color: #0f172a;
+}
+
+/* Lista de Tarefas */
+.lista-tarefas {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.card-tarefa {
+  background: #ffffff;
+  padding: 18px 22px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tarefa-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tarefa-link {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #0284c7;
+  text-decoration: none;
+}
+
+.tarefa-link:hover {
+  text-decoration: underline;
+}
+
+.status {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.status.concluida {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.status.pendente {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+/* Formulário Nova Tarefa */
+.form-tarefa {
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.campo label {
+  font-weight: 600;
+  color: #334155;
+}
+
+.campo input,
+.campo textarea {
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.btn-adicionar {
+  background-color: #0284c7;
+  color: #ffffff;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.btn-adicionar:hover {
+  background-color: #0369a1;
+}
+
+.mensagem-sucesso {
+  margin-top: 16px;
+  padding: 14px;
+  background-color: #dcfce7;
+  color: #166534;
+  border: 1px solid #86efac;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+/* Categorias e Detalhes */
+.grid-categorias {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card-categoria,
+.card-detalhes {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.06);
+}
+
+.card-categoria h2 {
+  color: #0284c7;
+  margin-bottom: 10px;
+}
+
+.card-detalhes p {
+  margin-bottom: 12px;
+  font-size: 1.05rem;
+}
+
+.btn-voltar {
+  display: inline-block;
+  margin-top: 16px;
+  color: #0284c7;
+  text-decoration: none;
+  font-weight: 600;
+}
